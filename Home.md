@@ -1,6 +1,6 @@
 ### Welcome to Simple Ray Tracer Implementation
 
-Hi! I'm Young-Min and teaching in Tongmyong University. 
+Hi! I'm Young-Min and teaching at Tongmyong University. 
 
 I just implemented simple ray tracing algorithms.  The implementation of this ray tracer is based on Perter Shirley's "Ray Tracing in One Weekend" and "Ray Tracing: the Next Week."
 
