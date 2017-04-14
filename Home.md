@@ -2,7 +2,7 @@
 
 Hi! I'm Young-Min and teaching at Tongmyong University. 
 
-I just implemented simple ray tracing algorithms.  The implementation of this ray tracer is based on Perter Shirley's "Ray Tracing in One Weekend" and "Ray Tracing: the Next Week."
+I just implemented simple ray tracing algorithms.  The implementation of this ray tracer is based on Peter Shirley's "Ray Tracing in One Weekend" and "Ray Tracing: the Next Week."
 
 This software has been implemented with standard and general C++ code without using any special libraries or system-dependent features. 
 
