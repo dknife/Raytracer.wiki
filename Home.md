@@ -26,5 +26,5 @@ This software has been implemented with standard and general C++ code without us
 <img src="https://github.com/dknife/Raytracer/blob/master/images/emitter.PNG" height=300>
 <img src="https://github.com/dknife/Raytracer/blob/master/images/emitter2.PNG" height=300>
 <img src="https://github.com/dknife/Raytracer/blob/master/images/iri2.PNG" height=300>
-<img src="https://github.com/dknife/Raytracer/blob/master/images/perl1.PNG" height=300>
+<img src="https://github.com/dknife/Raytracer/blob/master/images/pearl1.PNG" height=300>
 
