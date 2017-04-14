@@ -22,10 +22,9 @@ This software has been implemented with standard and general C++ code without us
 ### Gallery 
 
 <img src="https://github.com/dknife/Raytracer/blob/master/images/0408.PNG" height=300>
-<img src="" height=300>
-<img src="" height=300>
-<img src="" height=300>
-<img src="" height=300>
-<img src="" height=300>
-<img src="" height=300>
+<img src="https://github.com/dknife/Raytracer/blob/master/images/all.PNG" height=300>
+<img src="https://github.com/dknife/Raytracer/blob/master/images/emitter.PNG" height=300>
+<img src="https://github.com/dknife/Raytracer/blob/master/images/emitter2.PNG" height=300>
+<img src="https://github.com/dknife/Raytracer/blob/master/images/iri2.PNG" height=300>
+<img src="https://github.com/dknife/Raytracer/blob/master/images/perl1.PNG" height=300>
 
