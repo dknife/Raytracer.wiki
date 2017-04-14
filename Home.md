@@ -21,7 +21,7 @@ This software has been implemented with standard and general C++ code without us
 
 ### Gallery 
 
-<img src="" height=300>
+<img src="https://github.com/dknife/Raytracer/blob/master/images/0408.PNG" height=300>
 <img src="" height=300>
 <img src="" height=300>
 <img src="" height=300>
