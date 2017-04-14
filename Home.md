@@ -1,19 +1,22 @@
 ### Welcome to Simple Ray Tracer Implementation
 
 Hi! I'm Young-Min and teaching in Tongmyong University. 
-I just implemented simple ray tracing algorithms. 
-The implementation of this ray tracer is based on Perter Shirley's "Ray Tracing in One Weekend" and "Ray Tracing: the Next Week."
-Implementation has been done with standard and general C++ code without using any special libraries or system-dependent features. 
+
+I just implemented simple ray tracing algorithms.  The implementation of this ray tracer is based on Perter Shirley's "Ray Tracing in One Weekend" and "Ray Tracing: the Next Week."
+
+This software has been implemented with standard and general C++ code without using any special libraries or system-dependent features. 
 
 ### Version 0.1
 
-Ray Tracer for Spheres, Axis-aligned Planes, and Axis-Aligned Boxes.
+- Ray Tracer for Spheres, Axis-aligned Planes, and Axis-Aligned Boxes.
 
-Supported materials: metal, lambertian, dielectric, spectral dielectric, iridescent
+- AABB-based bounding volume hierarchy
 
-Textures: constant, image, Perlin noise.
+- Supported materials: metal, lambertian, dielectric, spectral dielectric, iridescent
 
-[Source Code Repository]()
+- Textures: constant, image, Perlin noise.
+
+[Source Code Repository](https://github.com/dknife/Raytracer/tree/master/Raytracer01/Raytracer01)
 
 
 ### Gallery 
