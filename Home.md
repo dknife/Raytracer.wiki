@@ -16,7 +16,9 @@ This software has been implemented with standard and general C++ code without us
 
 - Supported materials: metal, lambertian, dielectric, spectral dielectric, iridescent
 
-- Textures: constant, image, Perlin noise.
+- Textures: constant, image, Perlin 
+
+### Download here 
 
 [Source Code Repository](https://github.com/dknife/Raytracer/tree/master/Raytracer01/Raytracer01)
 
